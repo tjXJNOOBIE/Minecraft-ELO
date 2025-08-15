@@ -1,0 +1,9 @@
+name: Ranking
+main: dev.tjxjnoobie.ranking.Main
+version: 0.5
+commands:
+  grade:
+  ranking:
+  legacy:
+
+
